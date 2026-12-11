@@ -386,6 +386,12 @@ img, svg {
   }
 }
 
+@media (min-width: 768px) {
+  .hero-subtitle {
+    white-space: nowrap;
+  }
+}
+
 .hero-title {
   font-family: var(--font-serif);
   font-size: 2.25rem;
@@ -603,11 +609,17 @@ img, svg {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 3rem;
+  gap: 1.5rem 2rem;
   flex-wrap: wrap;
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+@media (min-width: 640px) {
+  .past-companies-list {
+    gap: 2rem 3rem;
+  }
 }
 
 .past-company-link {
@@ -675,8 +687,7 @@ img, svg {
 
 @media (min-width: 768px) {
   .about-section {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.5rem;
+    gap: 2rem;
   }
 }
 
@@ -715,12 +726,6 @@ img, svg {
   margin-top: 1.25rem;
 }
 
-@media (min-width: 768px) {
-  .about-content {
-    grid-column: span 2 / span 2;
-  }
-}
-
 /* Skills Section */
 .skills-section {
   padding-top: 3.5rem;
@@ -741,8 +746,7 @@ img, svg {
 
 @media (min-width: 768px) {
   .skills-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.5rem;
+    gap: 2rem;
   }
 }
 
@@ -753,7 +757,6 @@ img, svg {
 
 @media (min-width: 768px) {
   .skills-content {
-    grid-column: span 2 / span 2;
     gap: 2rem;
   }
 }
@@ -826,12 +829,7 @@ img, svg {
 
 @media (min-width: 768px) {
   .work-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.5rem;
-  }
-
-  .work-content {
-    grid-column: span 2 / span 2;
+    gap: 2rem;
   }
 }
 
@@ -985,14 +983,7 @@ img, svg {
 
 @media (min-width: 768px) {
   .contact-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.5rem;
-  }
-}
-
-@media (min-width: 768px) {
-  .contact-content {
-    grid-column: span 2 / span 2;
+    gap: 2rem;
   }
 }
 
