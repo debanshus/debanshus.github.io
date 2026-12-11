@@ -583,6 +583,91 @@ img, svg {
   }
 }
 
+/* Past Companies Section */
+.section.past-companies-section {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  text-align: center;
+}
+
+.past-companies-heading {
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.past-companies-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.past-company-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: inherit;
+  border-radius: var(--radius);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .past-company-link {
+    transition: transform 0.2s ease;
+  }
+
+  .past-company-link:hover,
+  .past-company-link:focus-visible {
+    transform: scale(1.05);
+  }
+}
+
+.past-company-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.past-company-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.past-company-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 5px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.past-company-badge-img {
+  width: 100%;
+  height: auto;
+}
+
+.past-company-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
 .about-section {
   display: grid;
   gap: 1.5rem;
@@ -734,6 +819,22 @@ img, svg {
   }
 }
 
+.work-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .work-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+
+  .work-content {
+    grid-column: span 2 / span 2;
+  }
+}
+
 .work-header {
   display: flex;
   align-items: flex-end;
@@ -779,15 +880,15 @@ img, svg {
 
 @media (min-width: 768px) {
   .project-item {
-    grid-template-columns: 8.5rem 1fr;
-    gap: 2rem;
+    grid-template-columns: 3rem 1fr;
+    gap: 1.5rem;
   }
 }
 
 @media (min-width: 1024px) {
   .project-item {
-    grid-template-columns: 10rem 1fr;
-    gap: 2.5rem;
+    grid-template-columns: 3rem 1fr;
+    gap: 1.5rem;
   }
 }
 
